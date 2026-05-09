@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"/Users/nick/Documents/Agentic Workflows/Reselling Bot/.claude/commands\" \"/Users/nick/Documents/Agentic Workflows/Reselling Bot/routines\" \"/Users/nick/Documents/Agentic Workflows/Reselling Bot/scripts\" \"/Users/nick/Documents/Agentic Workflows/Reselling Bot/memory\" && find \"/Users/nick/Documents/Agentic Workflows/Reselling Bot\" -type d | sort)",
+      "Bash(chmod +x \"/Users/nick/Documents/Agentic Workflows/Reselling Bot/scripts/twitter.sh\" \"/Users/nick/Documents/Agentic Workflows/Reselling Bot/scripts/prices.sh\" \"/Users/nick/Documents/Agentic Workflows/Reselling Bot/scripts/telegram.sh\")",
+      "Bash(bash \"/Users/nick/Documents/Agentic Workflows/Reselling Bot/scripts/telegram.sh\" message \"ResellBot smoke test\")",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)"
+    ],
+    "additionalDirectories": [
+      "/Users/nick/Documents/Agentic Workflows/Reselling Bot/.claude"
+    ]
+  }
+}
