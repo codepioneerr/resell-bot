@@ -24,18 +24,12 @@ if [[ -z "$TOKEN" || -z "$CHAT" ]]; then
 fi
 
 send() {
+  local payload
+  payload=$(python3 -c "import json,sys; print(json.dumps({'chat_id':sys.argv[1],'text':sys.argv[2],'parse_mode':'HTML','disable_web_page_preview':True}))" "$CHAT" "$1")
   curl -fsS -X POST \
     "https://api.telegram.org/bot$TOKEN/sendMessage" \
     -H 'Content-Type: application/json' \
-    -d "$(python3 -c "
-import json,sys
-print(json.dumps({
-  'chat_id':  sys.argv[1],
-  'text':     sys.argv[2],
-  'parse_mode': 'HTML',
-  'disable_web_page_preview': True
-}))
-" "$CHAT" "$1")"
+    -d "$payload"
 }
 
 case "$cmd" in
